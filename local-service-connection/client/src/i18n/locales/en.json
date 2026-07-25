@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "chat": "Chat",
+    "dashboard": "Dashboard",
+    "emergency": "Emergency"
+  },
+  "services": {
+    "searchPlaceholder": "Search by Keyword or Name...",
+    "radius": "Search Radius (km)",
+    "noResults": "No services found in this area. Try increasing the search radius.",
+    "recommended": "Recommended for you"
+  },
+  "chat": {
+    "title": "Chat",
+    "loginToChat": "Please log in to use chat.",
+    "searchPeople": "Search people...",
+    "noConversations": "No conversations yet.",
+    "selectConversation": "Select a conversation",
+    "typeMessage": "Type a message…"
+  },
+  "emergency": {
+    "title": "Emergency Help",
+    "subtitle": "Send a priority request to available workers near you.",
+    "sendSos": "SEND SOS",
+    "alertSent": "ALERT SENT",
+    "loginRequired": "Please log in to send an emergency request."
+  },
+  "offline": {
+    "queued": "You're offline. Action queued and will sync when you’re back online."
+  }
+}
+
